@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Apache-2.0
+// SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS-compositor-effects: compositor effects component model.
 //!
 //! Real implementation: effects, events, validation, deterministic storage.
