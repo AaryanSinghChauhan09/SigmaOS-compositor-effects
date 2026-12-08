@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 fn main() {
     let running = compositor_effects::detect_running();
     let act: Vec<_> = running.iter().filter(|c| c.running).collect();

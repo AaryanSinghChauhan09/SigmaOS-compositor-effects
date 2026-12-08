@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-compositor-effects — visual effect detection & audit.
 //!
 //! Detects the running compositor and reports which effects
