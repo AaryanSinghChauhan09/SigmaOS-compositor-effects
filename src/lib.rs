@@ -78,10 +78,7 @@ pub const COMPOSITORS: &[Compositor] = &[
 
 /// Detect running compositor by process scan.
 pub fn detect_running() -> Vec<Compositor> {
-    let procs = std::fs::read_to_string("/proc")
-        .ok()
-        .map(|_| proc_names())
-        .unwrap_or_default();
+    let procs = proc_names();
     COMPOSITORS
         .iter()
         .map(|c| {
