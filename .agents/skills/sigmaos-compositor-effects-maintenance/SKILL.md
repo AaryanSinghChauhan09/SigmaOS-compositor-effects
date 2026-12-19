@@ -1,6 +1,6 @@
 ---
 name: sigmaos-compositor-effects-maintenance
-description: Maintain SigmaOS-compositor-effects (system): compositor effects
+description: "Maintain SigmaOS-compositor-effects (system): compositor effects"
 ---
 
 # SigmaOS-compositor-effects Maintenance & Parity Skill
