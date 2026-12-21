@@ -7,7 +7,7 @@ description = "compositor effects"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-compositor-effects"]
 depends_on = []
 
 [maturity]
