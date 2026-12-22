@@ -4,7 +4,7 @@ compositor effects
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-compositor-effects`
 - **Maturity:** Implemented
 - **Language:** rust
 
